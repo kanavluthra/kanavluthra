@@ -19,9 +19,6 @@ B.Tech CSE undergraduate at **VIT Bhopal University** focused on backend systems
 - **PalmFlix** - Self-hosted home media server built to stream movies and shows directly from a phone to other devices on the network.
   *Stack: Python, FastAPI, SQL, TMDB API*
 
-- **Teleconsultation Queue & Triage System** - Android prototype using generative AI for patient triage and queue management.
-  *Stack: Python, Flet, Google GenAI SDK*
-
 ---
 
 ### Tech Stack
